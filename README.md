@@ -1,4 +1,4 @@
-<img src="assets/header.svg?v=4" alt="Mohamed Mahmoud — Flutter Developer & vibe-coder, building with AI" width="100%" />
+<img src="assets/header.svg?v=5" alt="Mohamed Mahmoud — Flutter Developer & vibe-coder, building with AI" width="100%" />
 
 ```text
 $ git log --graph --oneline
@@ -61,7 +61,6 @@ Also working with **REST APIs**, **Dio**, **Provider**, **Firestore**, and **Fir
 <p align="left">
   <img src="https://img.shields.io/badge/Dart-main%20language-120606?style=for-the-badge&logo=dart&logoColor=ff4d4d" alt="Dart, main language" />
   <img src="https://img.shields.io/badge/Flutter-mobile%20apps-120606?style=for-the-badge&logo=flutter&logoColor=ff4d4d" alt="Flutter, mobile apps" />
-  <img src="https://img.shields.io/badge/JavaScript-also%20building-120606?style=for-the-badge&logo=javascript&logoColor=ff4d4d" alt="JavaScript, also building" />
 </p>
 
 <p align="left">
