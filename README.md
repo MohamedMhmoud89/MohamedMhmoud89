@@ -52,7 +52,7 @@ Also working with **REST APIs**, **Dio**, **Provider**, **Firestore**, and **Fir
 </p>
 
 <p>
-  <a href="https://github.com/MohamedMhmoud89/Islami"><img src="https://raw.githubusercontent.com/MohamedMhmoud89/Islami/master/assets/images/quran_icn.png" width="30" height="30" alt="Islami logo" /></a>
+  <a href="https://github.com/MohamedMhmoud89/Islami"><img src="https://raw.githubusercontent.com/MohamedMhmoud89/Islami/master/assets/images/quran_header_icn.png" width="30" height="30" alt="Islami logo" /></a>
   &nbsp;<strong><a href="https://github.com/MohamedMhmoud89/Islami">Islami</a></strong> — Islamic app with audio playback and two languages. <code>Dart</code>
 </p>
 
