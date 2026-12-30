@@ -24,13 +24,7 @@ class Developer {
 ## `~/stack`
 
 <p align="left">
-  <img src="assets/stack/flutter.svg?v=2" width="64" alt="Flutter" title="Flutter" />
-  <img src="assets/stack/dart.svg?v=2" width="64" alt="Dart" title="Dart" />
-  <img src="assets/stack/firebase.svg?v=2" width="64" alt="Firebase" title="Firebase" />
-  <img src="assets/stack/git.svg?v=2" width="64" alt="Git" title="Git" />
-  <img src="assets/stack/github.svg?v=2" width="64" alt="GitHub" title="GitHub" />
-  <img src="assets/stack/vscode.svg?v=2" width="64" alt="VS Code" title="VS Code" />
-  <img src="assets/stack/androidstudio.svg?v=2" width="64" alt="Android Studio" title="Android Studio" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,git,github,vscode,androidstudio&theme=dark&perline=7" alt="Flutter, Dart, Firebase, Git, GitHub, VS Code, Android Studio" />
 </p>
 
 Also working with **REST APIs**, **Dio**, **Provider**, **Firestore**, and **Firebase Auth**.
@@ -38,27 +32,27 @@ Also working with **REST APIs**, **Dio**, **Provider**, **Firestore**, and **Fir
 ## `~/projects`
 
 <p>
-  <a href="https://github.com/MohamedMhmoud89/movies"><img src="assets/icons/movies.svg" width="36" height="36" alt="movies logo" /></a>
+  <a href="https://github.com/MohamedMhmoud89/movies"><img src="https://raw.githubusercontent.com/MohamedMhmoud89/movies/master/assets/images/movies-icon.png" width="36" height="36" alt="movies logo" /></a>
   &nbsp;<strong><a href="https://github.com/MohamedMhmoud89/movies">movies</a></strong> — Movie browser powered by a REST API and Firestore. <code>Dart</code>
 </p>
 
 <p>
-  <a href="https://github.com/MohamedMhmoud89/ToDo"><img src="assets/icons/todo.svg" width="36" height="36" alt="ToDo logo" /></a>
+  <a href="https://github.com/MohamedMhmoud89/ToDo"><img src="https://raw.githubusercontent.com/MohamedMhmoud89/ToDo/master/assets/images/logo.png" width="36" height="36" alt="ToDo logo" /></a>
   &nbsp;<strong><a href="https://github.com/MohamedMhmoud89/ToDo">ToDo</a></strong> — Task manager with sign-in, Firestore sync, and a calendar timeline. <code>Dart</code>
 </p>
 
 <p>
-  <a href="https://github.com/MohamedMhmoud89/chatnow"><img src="assets/icons/chatnow.svg" width="36" height="36" alt="chatnow logo" /></a>
+  <a href="https://github.com/MohamedMhmoud89/chatnow"><img src="https://raw.githubusercontent.com/MohamedMhmoud89/chatnow/master/assets/images/logo.png" width="36" height="36" alt="chatnow logo" /></a>
   &nbsp;<strong><a href="https://github.com/MohamedMhmoud89/chatnow">chatnow</a></strong> — Real-time chat built on Firebase Auth and Firestore. <code>Dart</code>
 </p>
 
 <p>
-  <a href="https://github.com/MohamedMhmoud89/news"><img src="assets/icons/news.svg" width="36" height="36" alt="news logo" /></a>
+  <a href="https://github.com/MohamedMhmoud89/news"><img src="https://raw.githubusercontent.com/MohamedMhmoud89/news/master/assets/images/logo.png" width="36" height="36" alt="news logo" /></a>
   &nbsp;<strong><a href="https://github.com/MohamedMhmoud89/news">news</a></strong> — Headlines reader with cached images and in-app links. <code>Dart</code>
 </p>
 
 <p>
-  <a href="https://github.com/MohamedMhmoud89/Islami"><img src="assets/icons/islami.svg" width="36" height="36" alt="Islami logo" /></a>
+  <a href="https://github.com/MohamedMhmoud89/Islami"><img src="https://raw.githubusercontent.com/MohamedMhmoud89/Islami/master/assets/images/quran_header_icn.png" width="36" height="36" alt="Islami logo" /></a>
   &nbsp;<strong><a href="https://github.com/MohamedMhmoud89/Islami">Islami</a></strong> — Islamic app with audio playback and two languages. <code>Dart</code>
 </p>
 
