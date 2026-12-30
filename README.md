@@ -72,8 +72,9 @@ Also working with **REST APIs**, **Dio**, **Provider**, **Firestore**, and **Fir
 ## `~/stats`
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MohamedMhmoud89&show_icons=true&hide_border=true&bg_color=120606&title_color=ff4d4d&icon_color=ff2e2e&text_color=f3e9e9&ring_color=ff2e2e&disable_animations=true" alt="Mohamed's GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedMhmoud89&layout=compact&hide_border=true&bg_color=120606&title_color=ff4d4d&text_color=f3e9e9&disable_animations=true&hide=html,c,c%2B%2B,cmake,swift,objective-c" alt="Most used languages" />
+  <img src="https://img.shields.io/badge/Dart-main%20language-120606?style=for-the-badge&logo=dart&logoColor=ff4d4d" alt="Dart, main language" />
+  <img src="https://img.shields.io/badge/Flutter-mobile%20apps-120606?style=for-the-badge&logo=flutter&logoColor=ff4d4d" alt="Flutter, mobile apps" />
+  <img src="https://img.shields.io/badge/JavaScript-also%20building-120606?style=for-the-badge&logo=javascript&logoColor=ff4d4d" alt="JavaScript, also building" />
 </p>
 
 <p align="left">
