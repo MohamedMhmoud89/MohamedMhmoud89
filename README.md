@@ -24,7 +24,13 @@ class Developer {
 ## `~/stack`
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,git,github,vscode,androidstudio&theme=dark&perline=7" alt="Flutter, Dart, Firebase, Git, GitHub, VS Code, Android Studio" />
+  <img src="assets/stack/flutter.svg" width="64" alt="Flutter" title="Flutter" />
+  <img src="assets/stack/dart.svg" width="64" alt="Dart" title="Dart" />
+  <img src="assets/stack/firebase.svg" width="64" alt="Firebase" title="Firebase" />
+  <img src="assets/stack/git.svg" width="64" alt="Git" title="Git" />
+  <img src="assets/stack/github.svg" width="64" alt="GitHub" title="GitHub" />
+  <img src="assets/stack/vscode.svg" width="64" alt="VS Code" title="VS Code" />
+  <img src="assets/stack/androidstudio.svg" width="64" alt="Android Studio" title="Android Studio" />
 </p>
 
 Also working with **REST APIs**, **Dio**, **Provider**, **Firestore**, and **Firebase Auth**.
