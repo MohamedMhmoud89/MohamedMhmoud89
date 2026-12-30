@@ -53,19 +53,9 @@ Also working with **REST APIs**, **Dio**, **Provider**, **Firestore**, and **Fir
     <td><code>Dart</code></td>
   </tr>
   <tr>
-    <td width="150"><strong><a href="https://github.com/MohamedMhmoud89/newsbydio">⚡ newsbydio</a></strong></td>
-    <td>News app structured around a Dio API layer.</td>
-    <td><code>Dart</code></td>
-  </tr>
-  <tr>
     <td width="150"><strong><a href="https://github.com/MohamedMhmoud89/Islami">🕌 Islami</a></strong></td>
     <td>Islamic app with audio playback and two languages.</td>
     <td><code>Dart</code></td>
-  </tr>
-  <tr>
-    <td width="150"><strong><a href="https://github.com/MohamedMhmoud89/streamo-proxy">🔀 streamo-proxy</a></strong></td>
-    <td>Proxy service built with JavaScript.</td>
-    <td><code>JavaScript</code></td>
   </tr>
 </table>
 
