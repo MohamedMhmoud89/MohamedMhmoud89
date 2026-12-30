@@ -1,4 +1,4 @@
-<img src="assets/header.svg" alt="Mohamed Mahmoud — Flutter Developer & vibe-coder, building with AI" width="100%" />
+<img src="assets/header.svg?v=3" alt="Mohamed Mahmoud — Flutter Developer & vibe-coder, building with AI" width="100%" />
 
 ```text
 $ git log --graph --oneline
