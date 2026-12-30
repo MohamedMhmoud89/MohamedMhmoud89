@@ -71,10 +71,6 @@ Also working with **REST APIs**, **Dio**, **Provider**, **Firestore**, and **Fir
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=MohamedMhmoud89&bg_color=120606&color=ff8a8a&line=ff2e2e&point=ffffff&area=true&area_color=ff2e2e&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution graph" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MohamedMhmoud89&theme=onedark&no-bg=true&no-frame=true&column=6&margin-w=8" alt="GitHub trophies" />
-</p>
-
 ## `~/connect`
 
 <p align="left">
