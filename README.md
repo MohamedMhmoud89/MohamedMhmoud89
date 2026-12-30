@@ -1,4 +1,4 @@
-<img src="assets/header.svg?v=3" alt="Mohamed Mahmoud — Flutter Developer & vibe-coder, building with AI" width="100%" />
+<img src="assets/header.svg?v=4" alt="Mohamed Mahmoud — Flutter Developer & vibe-coder, building with AI" width="100%" />
 
 ```text
 $ git log --graph --oneline
@@ -77,6 +77,8 @@ Also working with **REST APIs**, **Dio**, **Provider**, **Firestore**, and **Fir
 <p align="left">
   <a href="https://github.com/MohamedMhmoud89"><img src="https://img.shields.io/badge/GitHub-120606?style=for-the-badge&logo=github&logoColor=ff4d4d" alt="GitHub" /></a>
   <a href="https://x.com/MohamedMhmoud89"><img src="https://img.shields.io/badge/X-120606?style=for-the-badge&logo=x&logoColor=ff4d4d" alt="X" /></a>
+  <a href="https://www.facebook.com/mohamedmhmoud89"><img src="https://img.shields.io/badge/Facebook-120606?style=for-the-badge&logo=facebook&logoColor=ff4d4d" alt="Facebook" /></a>
+  <a href="https://www.instagram.com/mohamedmhmoud89"><img src="https://img.shields.io/badge/Instagram-120606?style=for-the-badge&logo=instagram&logoColor=ff4d4d" alt="Instagram" /></a>
   <img src="https://img.shields.io/badge/Helwan%2C%20Cairo-Egypt-120606?style=for-the-badge&logo=googlemaps&logoColor=ff4d4d" alt="Helwan, Cairo, Egypt" />
 </p>
 
